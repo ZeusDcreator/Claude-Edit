@@ -1,1 +1,4 @@
 output/
+work/
+pipeline/work/
+__pycache__/
